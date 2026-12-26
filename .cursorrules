@@ -1,0 +1,17 @@
+# Project Rules for sample-react-app
+
+## Tech Stack
+- **Framework**: React (JavaScript, `.jsx` files — do NOT use TypeScript).
+- **Build Tool**: Vite.
+- **Styling**: Tailwind CSS utility classes.
+- **UI Components**: shadcn/ui components (installed/configured in JavaScript).
+- **Persistence**: Client-side JSON state persisted in `localStorage`.
+
+## Coding Conventions
+- Write functional React components and hooks (`useState`, `useEffect`, etc.).
+- Keep components small, modular, and reusable.
+- Style exclusively with Tailwind CSS classes; avoid adding custom CSS files unless necessary.
+- Prefer shadcn/ui primitives (Button, Card, Input, Dialog, etc.) for interactive UI elements.
+- Wrap all `localStorage` reads/writes in `try/catch` blocks using `JSON.stringify` and `JSON.parse`, with sensible fallback defaults if data is missing or corrupted.
+- Use a consistent, namespaced key prefix for `localStorage` entries (e.g., `sample-react-app:<key>`).
+- Never commit `.env` files, `node_modules/`, or `dist/`.
